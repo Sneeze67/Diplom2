@@ -1,0 +1,6 @@
+BASE_URL = f'https://stellarburgers.education-services.ru'
+REGISTER_URL = f'{BASE_URL}/api/auth/register'
+USER_URL = f'{BASE_URL}/api/auth/user'
+LOGIN_URL = f'{BASE_URL}/api/auth/login'
+ORDER_URL = f'{BASE_URL}/api/orders'
+INGREDIENT_URL = f'{BASE_URL}/api/ingredients'
