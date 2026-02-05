@@ -1,0 +1,4 @@
+1. Тип функции: <class 'dict'>
+2. Callable: False
+1. Тип функции: <class 'dict'>
+2. Callable: False
